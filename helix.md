@@ -109,22 +109,30 @@ Modificar diretório:
 
 ## Vantagens
 
-- Leader <space> nativo
-- Pickers nativos
-- HelpKeys ao pressionar <leader>
-- Comando `:54` move cursor automáticamente
-- Map `gw` plugin de `hoop,fast` nativo
-- Map `f,t` continuam extenden-se além da linha atual
+- Leader <space>
+- Pickers
+- Indent blank line
+- WhichKeys
+- Numb `:54` move cursor automáticamente
+- Hop `gw`
+- MiniAI `f,t` continuam extenden-se além da linha atual para próxima `Alt+.`
 - Map `<c-r>` em insert exibe ajuda dos registros
 
 ## Desvantagens
 
 - Limpar trecho de linha a frente como `C` no vim não funciona
-- Comandos específicos em linha como `:5{d,y}` para apagar, copiar linha específica não funciona
+- Ponto não repete última ação, é necessário criar macros
+- Diversos mapeamentos com `Alt` na mão esquerda dificuldam a combinação
+- Comandos específicos de linha como `:5{d,y}` para apagar, copiar linha específica não funciona
 - Não gera auto-complete das palavras do arquivo nativamente
 - Não gera auto-complete de arquivos como `<c-x>f`
 - Auto-complete precisa ser completado com <enter>, não aceita <c-y>
-- Map de upper e lower case usa ` e <alt>` WTF!
+- Map de upper e lower case usa é <alt>` WTF!
+
+## Observações pessoais
+
+O Helix tem uma filosofia incrível, é leve, estável, bom para editar arquivos grandes, muitas opções bacanas, mas muitos aspéctos considerados simples no nvim ele não possúi.
+Creio que em alguns anos muitas dessas questões serão sanadas, mas é muito difícil que usuários avançados do vim/nvim migrem totalmente a probabilidade ainda é o inverso, de pessoas começarem no Helix ficarem avançado e irem para o Nvim.
 
 ## Links
 
