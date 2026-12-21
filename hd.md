@@ -14,6 +14,16 @@ dd if=/dev/zero of=teste_estresse.img bs=1M count=10000 status=progress conv=fda
 journalctl -b -p err
 ```
 
+Gparted com suporte para formatação
+
+```
+# exfat
+sudo pacman -S exfatprogs
+
+# ntfs
+sudo pacman -S ntfs-3g
+```
+
 ## Formatação
 
 ### Linux (Estrutura Clássica MBR)

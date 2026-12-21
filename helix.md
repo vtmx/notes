@@ -110,13 +110,14 @@ Modificar diretório:
 ## Vantagens
 
 - Leader <space>
-- Pickers
+- Bufferline
+- Statusline
 - Indent blank line
+- Pickers
 - WhichKeys
 - Numb `:54` move cursor automáticamente
 - Hop `gw`
 - MiniAI `f,t` continuam extenden-se além da linha atual para próxima `Alt+.`
-- Map `<c-r>` em insert exibe ajuda dos registros
 
 ## Desvantagens
 
@@ -128,6 +129,7 @@ Modificar diretório:
 - Não gera auto-complete de arquivos como `<c-x>f`
 - Auto-complete precisa ser completado com <enter>, não aceita <c-y>
 - Map de upper e lower case usa é <alt>` WTF!
+- Sem help nativo, no vim tudo é pesquisável em um help local
 
 ## Observações pessoais
 
